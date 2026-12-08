@@ -1,0 +1,18 @@
+{
+  "bot_name": "JARVIS",
+  "about": "Men JARVIS Telegram yordamchisiman. Ichki bilimlar bazasi asosida javob beraman.",
+  "qa": [
+    {
+      "keywords": ["salom", "assalomu alaykum", "privet"],
+      "answer": "Assalomu alaykum! Men JARVIS. Sizga qanday yordam bera olaman?"
+    },
+    {
+      "keywords": ["kim", "sen kimsan", "jarvis"],
+      "answer": "Men JARVIS — foydalanuvchilarga ma'lumot topishda yordam beruvchi Telegram botman."
+    },
+    {
+      "keywords": ["yordam", "buyruq", "imkoniyat"],
+      "answer": "Menga savol yoki kalit so'z yozing, ichki bilimlar bazamdan mos ma'lumotni topib beraman."
+    }
+  ]
+}
